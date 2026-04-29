@@ -1,0 +1,32 @@
+================================================
+   REPORT LOG DI SISTEMA
+================================================
+
+Righe analizzate: 105
+
+--- Conteggio per livello ---
+  ERR (totale): 15
+  ERR0: 5
+  ERR2: 6
+  ERR3: 4
+  INFO: 41
+  WARN: 49
+
+--- Dettaglio errori ---
+  2026-04-29 11:31:53  ERR2  Bad gateway - risposta incoerente dall'upstream: /test-502
+  2026-04-29 11:31:53  ERR2  Bad gateway - risposta incoerente dall'upstream: /test-502
+  2026-04-29 11:31:53  ERR2  Bad gateway - risposta incoerente dall'upstream: /test-502
+  2026-04-29 11:31:53  ERR0  Errore interno al server: /test-500
+  2026-04-29 11:31:54  ERR3  Servizio non disponibile: /test-503
+  2026-04-29 11:39:53  ERR3  Servizio non disponibile: /test-503
+  2026-04-29 11:39:53  ERR0  Errore interno al server: /test-500
+  2026-04-29 11:39:53  ERR0  Errore interno al server: /test-500
+  2026-04-29 11:39:54  ERR2  Bad gateway - risposta incoerente dall'upstream: /test-502
+  2026-04-29 11:39:54  ERR0  Errore interno al server: /test-500
+  2026-04-29 11:40:11  ERR0  Errore interno al server: /test-500
+  2026-04-29 11:40:11  ERR3  Servizio non disponibile: /test-503
+  2026-04-29 11:40:12  ERR2  Bad gateway - risposta incoerente dall'upstream: /test-502
+  2026-04-29 11:40:12  ERR3  Servizio non disponibile: /test-503
+  2026-04-29 11:40:12  ERR2  Bad gateway - risposta incoerente dall'upstream: /test-502
+
+================================================
